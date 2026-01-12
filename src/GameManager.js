@@ -21,7 +21,7 @@ class GameManager {
         }
 
         this.#scores.forEach((player, place) => {
-            console.log(`${place + 1}. ${player.score} (${player.name} - ${player.date})`)
+            console.log(`${place + 1}. ${player.score} (${player.name}) - ${player.date}`)
         });
     }
 

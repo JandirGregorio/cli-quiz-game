@@ -34,8 +34,8 @@ class Quiz {
     }
 
     finish() {
-        const finalScore = Math.round((this.correctCount / this.#questions.length) * 100);
         console.clear();
+        const finalScore = Math.round((this.correctCount / this.#questions.length) * 100);
         console.log(`Quiz Complete! Final Score: ${finalScore}%`);
 
         if (this.scoreManager.isTopFive(finalScore)) {
